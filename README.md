@@ -2,7 +2,7 @@
 
 **把日常照片画成一幅有阳光的油画。** 上传照片，说一句「用 CZ-oilpaint」。默认每张照片得到一张 **1:1 方图**，保留原来的视角、表情和物件位置。
 
-**[下载 CZ-oilpaint v1.0.0 安装包](./downloads/cz-oilpaint-v1.0.0.zip?raw=true)**　·　[查看技能指令](./skills/cz-oilpaint/SKILL.md)
+**[下载 CZ-oilpaint v1.0.0 安装包](https://github.com/readingcandera/CZ-oilpaint/releases/download/v1.0.0/cz-oilpaint-v1.0.0.zip)**　·　[版本说明](https://github.com/readingcandera/CZ-oilpaint/releases/tag/v1.0.0)　·　[查看技能指令](./skills/cz-oilpaint/SKILL.md)
 
 Codex 和 WorkBuddy 桌面端共用这一个包。请下载上方的安装包。GitHub 的「Code → Download ZIP」会打包整个仓库，不能直接当成单个技能上传。
 
