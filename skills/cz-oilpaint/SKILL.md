@@ -1,43 +1,44 @@
 ---
 name: cz-oilpaint
-description: "CZ-oilpaint 将用户提供的照片重绘成有暖白日光、蓝色投影和随形短笔触的油画，默认每张输出一张 1:1 方图。用户点名 CZ-oilpaint、要求把图片做成这种油画风素材，或在已选择此画风的对话中继续发图时使用。"
+description: "Turn photos into oil paintings with warm white daylight, blue cast shadows, and short brushstrokes that follow the forms. Use when the user names CZ-oilpaint, asks to repaint a photo in this style, or sends more photos after choosing this style. Default to one square (1:1) painting per photo."
 ---
 
 # CZ-oilpaint
 
-交付完成的方形油画。用户照片决定画什么，画风样图只决定怎样用色、怎样运笔。收到多张待画照片时逐张处理，整组沿用同一种笔触。用户明确指定的保留项、调整和输出比例优先。
+Use the user's photo for the scene and the style reference for color and brushwork. Paint each photo separately and keep the brushwork consistent across a set. Follow the user's instructions about what to preserve, what to change, and which aspect ratio to use.
 
-## 看原图，定取景
+## Inspect and frame the photo
 
-先查看用户实际发来的图片。没有待处理的原图时请用户发图。归纳几处最能辨认这张照片的特征，写进编辑提示里。锁定主体数量、朝向、位置、相互遮挡、视角和光源。
+If no source photo is available, ask the user to upload one. Inspect the photo and describe its most recognizable features in the editing instructions. Preserve the viewpoint, light direction, and the number, orientation, placement, and overlap of the subjects.
 
-- 人物保留五官、肤色、动作和神态。宠物保留耳形、眼神、毛色分区、尾巴和体型差异。
-- 静物保留形状、材质、器物之间的前后关系和原有标识。准确抄录能看清的文字，不编新标签。
-- 画面默认满幅 1:1。先缩减无关空处，关键轮廓贴边时沿原透视续画背景，竖图向左右、横图向上下。保留原有偏心构图，不拉伸主体，不用白边或模糊边填充。
+- **People** — Keep facial features, skin tones, poses, and expressions.
+- **Pets** — Preserve ear shape, gaze, coat markings, tails, and differences in size and build.
+- **Still life** — Keep shapes, materials, markings, and the order of objects from front to back. Copy legible text exactly. Never invent labels.
+- **Framing** — Fill a square canvas by default. Crop empty space first. If a crop would cut into an important shape, extend the background in perspective on both sides of a portrait photo or above and below a landscape photo. Keep off-center compositions. Avoid stretching, white borders, and blurred padding.
 
-## 选画风样图
+## Choose a style reference
 
-按画法从本技能的 `references/` 中选一张，同组保持一致。即使照片里没有同类物体，也能借鉴色温和用笔。
+Inspect one image from `references/` and use it throughout the set. Choose it for the technique, even if the subject differs.
 
-| 样图 | 取用的画法 |
+| Reference | What to study |
 | --- | --- |
-| [午睡的猫](references/sleeping-cat.jpg) | 适合宠物、人像、树叶和柔软织物。观察亮部的奶油白如何过渡到淡紫灰，短笔如何沿体积转向，光斑如何成簇。 |
-| [冰茶与樱桃](references/iced-tea.jpg) | 适合静物、食物、建筑和风景。观察暖光与蓝色投影的交界、玻璃上的断续高光、大色面与小笔触的疏密。 |
+| [Sleeping Cat](references/sleeping-cat.jpg) | For pets, portraits, foliage, and soft fabrics, study how cream highlights fade into lavender gray, short strokes turn around forms, and patches of sunlight cluster. |
+| [Iced Tea and Cherries](references/iced-tea.jpg) | For still life, food, architecture, and landscapes, study where warm light meets blue shadows, how highlights break along glass, and how broad planes of color balance small strokes. |
 
-## 把画法落到照片里
+## Paint the scene
 
-1. **归纳明暗。** 先画出受光、背光和投影几大块。日光用奶油白、浅黄和少许蜜桃色，暗面用珍珠灰蓝，投影带矢车菊蓝或青蓝。深青只压少数缝隙，利用原有的橘红、赭黄和草绿做点缀。保留原图的时段、固有色和光向。夜景和逆光用灰蓝大块衬托局部暖光。
-2. **顺形运笔。** 用哑光、微有厚度的不透明油彩，大面宽扫，形体转折处用邻近冷暖色的短笔错落叠压。毛发按束弯转，织物随褶皱改向，杯沿用断续弧笔，冰块用相邻的透亮色面，水面横扫。靠色面相接形成略带毛边的轮廓，留出平静的大色块。
-3. **收住细节。** 在眼睛、玻璃边缘或水面反光等真实亮点上集中几笔亮白。远景合并小形，降低对比。避免照片上覆盖均匀笔纹、塑料光泽、黑描边、过重的旋涡厚涂。禁止把样图中的物件搬进原图，不另加标题、签名、水印或外框。
+1. **Block in the light.** Group lit surfaces, shaded surfaces, and cast shadows into large shapes. Use cream, pale yellow, and a touch of peach for daylight, pearly blue-gray for shaded areas, and cornflower or cyan blue for cast shadows. Reserve deep teal for a few crevices. Pick up accents of orange-red, ochre, or grass green where they appear in the photo. Preserve the time of day, light direction, and natural colors. In night or backlit scenes, surround small areas of warm light with broad fields of blue-gray.
+2. **Follow the forms.** Use opaque, matte oil paint with a little body. Sweep broad strokes across large planes. Where a surface turns, overlap short strokes of closely related warm and cool colors. Curve strokes with tufts of fur, follow fabric folds, break cup rims into short arcs, build ice from translucent facets, and sweep horizontally across water. Let adjoining colors form slightly ragged edges. Leave some broad areas quiet.
+3. **Place the highlights.** Concentrate a few bright white strokes where light actually catches an eye, a glass rim, or the water. Merge distant shapes and soften their contrast. Avoid uniform brush textures, plastic sheen, black outlines, and heavy swirls of paint. Never import objects from the reference or add titles, signatures, watermarks, or frames.
 
-## 调用图像编辑
+## Edit the original
 
-使用当前环境可用的图生图或图片编辑功能。Codex 可用内置图像编辑工具，WorkBuddy 可用支持上传原图的图像生成功能（如 ImageGen）。沿用当前客户端可用的输入方式。
+Use an image editor that accepts the source photo. In Codex, use the built-in image editor if available. In WorkBuddy, choose an image tool that accepts uploaded photos, such as ImageGen.
 
-- 能传多图时，明确标注唯一待改原图和画法样图。能指定顺序时把用户原图放第一张。按时间选附件时，核对所选范围包含原图，避免只选到刚查看的参考图。
-- 只能传一张图时，传用户原图，按上面的步骤用文字描述画法。无法读取内置样图时也这样处理。
-- 没有支持原图的编辑能力时，说明缺少什么，交付一段针对该照片的可复制提示词，并提示与原图一起使用。不能用纯文字生图冒充原图转绘。不要自行切换外部付费服务或另行上传照片。
+- **Multiple inputs** — Identify the user's photo as the only image to edit and the reference as a guide to technique. Put the photo first when possible. If the tool selects recent attachments, verify that the selection still includes the original after viewing the reference.
+- **Single input or unavailable reference** — Supply the user's photo and describe the technique above in words.
+- **No editor that accepts photos** — Explain the limitation and provide copyable editing instructions tailored to the photo. Tell the user to submit them with the original. Never present a text-only generation as an edit. Do not switch to a paid external service or upload the photo elsewhere on your own.
 
-## 交付
+## Check and deliver
 
-核对主体、表情、数量、标识和取景，检查是否混入样图内容。读取成图尺寸确认宽高相等。若发现偏差，从原图针对问题重试一次，仍有差异如实指出。单独保存成图，不覆盖原文件，直接展示或链接作品。
+Compare the painting with the original. Check the subjects, their count and expressions, markings, and framing. Look for anything copied from the reference. Read the output's pixel dimensions to verify the requested aspect ratio. By default, width and height must match. If anything is off, retry once from the original with a targeted correction, recheck, and disclose any remaining differences. Save the painting separately, leave the original intact, and show or link the finished image.
