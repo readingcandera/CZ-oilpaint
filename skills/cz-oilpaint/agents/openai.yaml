@@ -1,4 +1,4 @@
 interface:
   display_name: "CZ-oilpaint"
-  short_description: "把照片重绘成带暖白日光、蓝色投影和随形短笔触的 1:1 方形油画"
-  default_prompt: "用 $cz-oilpaint 把我发的照片画成油画，保留原图主体和场景，每张单独输出一张 1:1 方图。"
+  short_description: "Paint photos in oils with warm light and blue cast shadows"
+  default_prompt: "Use $cz-oilpaint to turn each uploaded photo into a separate square (1:1) oil painting. Preserve the subjects and scene in each photo."
