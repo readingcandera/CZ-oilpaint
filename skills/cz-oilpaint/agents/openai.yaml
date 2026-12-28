@@ -1,4 +1,4 @@
 interface:
   display_name: "CZ-oilpaint"
-  short_description: "Paint photos in oils with warm light and blue cast shadows"
+  short_description: "Paint photos in oils with luminous colors and rich brushwork"
   default_prompt: "Use $cz-oilpaint to turn each uploaded photo into a separate square (1:1) oil painting. Preserve the subjects and scene in each photo."
