@@ -1,6 +1,8 @@
 # CZ-oilpaint
 
-Turn a photo into a square oil painting with warm highlights, cool blue shadows, and short brushstrokes that follow the subject's shape. CZ-oilpaint keeps the scene and perspective of your photo and makes one painting per image.
+Turn everyday photos into expressive oil paintings with luminous colors, soft light, and rich brushwork. A skill for Codex and WorkBuddy.
+
+CZ-oilpaint creates one square painting per photo. It keeps the original scene and perspective, with shadow colors drawn from the light and surroundings in each photo.
 
 The included style references are [Sleeping Cat](references/sleeping-cat.jpg) and [Iced Tea and Cherries](references/iced-tea.jpg). Both are AI-generated. The skill chooses a reference for each set, or you can ask for one by name.
 
