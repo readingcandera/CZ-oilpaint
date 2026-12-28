@@ -2,7 +2,7 @@
 
 **Turn everyday photos into sunlit oil paintings.** Attach a photo in Codex or WorkBuddy and ask it to use CZ-oilpaint. Each photo becomes a separate **1:1 painting**, with the original scene, expressions, and point of view.
 
-**[Download the skill ZIP](https://github.com/readingcandera/CZ-oilpaint/releases/download/v1.0.0/cz-oilpaint-v1.0.0.zip)** · [Release notes](https://github.com/readingcandera/CZ-oilpaint/releases/latest) · [Skill instructions](./skills/cz-oilpaint/SKILL.md)
+**[Download the skill ZIP](https://github.com/readingcandera/CZ-oilpaint/releases/latest/download/cz-oilpaint.zip)** · [Release notes](https://github.com/readingcandera/CZ-oilpaint/releases/latest) · [Skill instructions](./skills/cz-oilpaint/SKILL.md)
 
 | Sleeping Cat | Iced Tea and Cherries |
 | :---: | :---: |
