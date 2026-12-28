@@ -1,6 +1,8 @@
 # CZ-oilpaint
 
-**Turn everyday photos into sunlit oil paintings.** Attach a photo in Codex or WorkBuddy and ask it to use CZ-oilpaint. Each photo becomes a separate **1:1 painting**, with the original scene, expressions, and point of view.
+**Turn everyday photos into expressive oil paintings with luminous colors, soft light, and rich brushwork.** A skill for Codex and WorkBuddy.
+
+Attach a photo and ask for CZ-oilpaint. Each photo becomes a separate **1:1 painting** that preserves the original scene, expressions, and point of view.
 
 **[Download the skill ZIP](https://github.com/readingcandera/CZ-oilpaint/releases/latest/download/cz-oilpaint.zip)** · [Release notes](https://github.com/readingcandera/CZ-oilpaint/releases/latest) · [Skill instructions](./skills/cz-oilpaint/SKILL.md)
 
@@ -9,7 +11,7 @@
 | ![An orange and white cat asleep in the sun on a blue chair](./skills/cz-oilpaint/references/sleeping-cat.jpg) | ![Sunlight shining through iced tea beside two cherries on striped linen](./skills/cz-oilpaint/references/iced-tea.jpg) |
 | Short, curved strokes follow the fur. Soft violet shadows fall across the wall. | Broken highlights trace the glass. Warm amber light spills into the blue shadow. |
 
-These two AI-generated studies guide the brushwork and color. Your photo supplies the subject.
+These two AI-generated studies show how the brushwork follows each form. The light and surroundings in your photo determine the color of the shadows.
 
 Use the **skill ZIP** linked above for both apps. GitHub's **Code → Download ZIP** includes the entire repository and extra folders.
 
